@@ -1,0 +1,12 @@
+import pandas as pd
+df = pd.DataFrame({"Name":["Aarav","Sana","Rohan","Sana",None],"Age":[21,22,None,22,20],"Marks":[78,None,68,None,88]})
+print("Original:")
+print(df)
+df["Name"] = df["Name"].fillna("Unknown")
+df["Age"] = df["Age"].fillna(df["Age"].mean())
+df["Marks"] = df["Marks"].fillna(df["Marks"].mean())
+df = df.drop_duplicates()
+print("\nCleaned:")
+print(df)
+print("\nMissing values:")
+print(df.isnull().sum())

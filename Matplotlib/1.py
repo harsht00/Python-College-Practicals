@@ -92,3 +92,15 @@ plt.xlabel("Study hours")
 plt.ylabel("Marks")
 plt.grid(True)
 plt.show()
+
+all_marks = marks.flatten()
+plt.hist(
+    all_marks,
+    bins = 5,
+    color = "skyblue",
+    edgecolor = "black"
+)
+plt.title("Distribution of students marks")
+plt.xlabel("Marks")
+plt.ylabel("Frequency")
+plt.show()

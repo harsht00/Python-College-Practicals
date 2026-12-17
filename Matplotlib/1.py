@@ -150,3 +150,16 @@ plt.title("Distribution of product price")
 plt.xlabel("Product Pricr")
 plt.ylabel("No. of product")
 plt.show()
+
+#Scatter plot - Quantity vs revenue
+plt.scatter(
+    df["Quantity"],
+    df["Revenue"],
+    color = "green",
+    s = 80
+)
+plt.title("Quantity vs Revenue")
+plt.xlabel("Quantity")
+plt.ylabel("Revenue")
+plt.grid(True)
+plt.show()

@@ -20,4 +20,22 @@ std_avg = marks.mean(axis=1)
 
 print("Subject wise average:" ,sub_avg)
 print("Student wise average:" ,std_avg)
-                 
+
+#1 Line graph - Subject wise
+plt.plot(
+    subjects,
+    sub_avg,
+    color = "blue",
+    marker = "o",
+    linestyle="-",
+    linewidth = 2,
+    markersize = 8
+)
+plt.title("Subject wise average")
+plt.xlabel("Subjects")
+plt.ylabel("Average marks")
+
+plt.ylim(0,100)
+plt.grid(True)
+plt.show()
+    

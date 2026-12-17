@@ -163,3 +163,16 @@ plt.xlabel("Quantity")
 plt.ylabel("Revenue")
 plt.grid(True)
 plt.show()
+
+#Line plot - Revenue by order
+plt.plot(
+    df["OrderID"],
+    df["Revenue"],
+    color = "orange",
+    marker = "*",
+)
+plt.title("Revenue across orders")
+plt.xlabel("OrderID")
+plt.ylabel("Revenue")
+plt.grid(False)
+plt.show()

@@ -1,5 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
+import pandas as pd
 students=np.array(["Charu","Bharat","Swara","Ashish","Rohan"])
 
 marks = np.array([
@@ -104,3 +105,8 @@ plt.title("Distribution of students marks")
 plt.xlabel("Marks")
 plt.ylabel("Frequency")
 plt.show()
+
+df = pd.read_csv("sales.csv")
+
+df["Revenue"]=df["Quantity"]*df["Price"]
+print(df)

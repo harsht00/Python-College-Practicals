@@ -38,4 +38,17 @@ plt.ylabel("Average marks")
 plt.ylim(0,100)
 plt.grid(True)
 plt.show()
-    
+
+#2 Bar chart - Student wise average
+
+plt.bar(
+    students,
+    std_avg,
+    color=["blue","green","orange","purple","cyan"]
+)
+plt.title("Student wise average")
+plt.xlabel("Students")
+plt.ylabel("Average Marks")
+plt.ylim(0,100)
+plt.grid(axis="y")
+plt.show()    

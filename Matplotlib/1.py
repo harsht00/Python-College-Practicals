@@ -52,3 +52,19 @@ plt.ylabel("Average Marks")
 plt.ylim(0,100)
 plt.grid(axis="y")
 plt.show()    
+
+#3 Multiple line plots
+plt.plot(subjects,marks[0],marker="o",label="Charu")
+plt.plot(subjects,marks[1],marker="s",label="Bharat")
+plt.plot(subjects,marks[2],marker="^",label="Swara")
+plt.plot(subjects,marks[3],marker="d",label="Ashish")
+plt.plot(subjects,marks[4],marker="*",label="Rohan")
+
+plt.title("Subject wise student performance")
+plt.xlabel("Subjects")
+plt.ylabel("Marks")
+
+plt.legend()
+plt.grid(True)
+plt.ylim(0,100)
+plt.show()
